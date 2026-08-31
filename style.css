@@ -1,0 +1,25 @@
+body{
+      background-color:#00B4D8;
+        
+}
+
+               
+
+
+p{font-size:23px;     
+}
+
+button{
+    background-color:#FBB02D;
+
+}
+hr{
+    border-color:#FBB02D;
+}
+.about-block {
+  font-size: large;
+  background-color: #FBB02D;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
